@@ -7,3 +7,8 @@ timedatectl set-local-rtc 1 --adjust-system-clock
 ```
 git config --global url."git@github.com:".insteadOf "https://github.com/"
 ```
+
+##### # SSH permission
+.ssh folder: 700
+.pub: 644
+private keys: 600
