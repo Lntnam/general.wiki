@@ -12,3 +12,6 @@ git config --global url."git@github.com:".insteadOf "https://github.com/"
 .ssh folder: 700
 .pub: 644
 private keys: 600
+
+##### # Stop all docker containers
+docker stop $(docker ps -a -q)
